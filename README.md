@@ -17,7 +17,7 @@ git clone https://github.com/crepto-qqq/engineering-test-workflow.git (Join-Path
 
 > $engineering-test-workflow 我第一次接手风扇转速验证。这是任务说明和测试记录，请帮我确认交付要求，边带边做。
 
-Agent 会询问「边带边做」或「以整理为主」，可随时切换。有项目文件时，换聊天后从项目目录和其中的 `AGENTS.md`、`handoff.md` 续接。
+Agent 会询问「边带边做」或「以整理为主」，可随时切换。边带边做时，每步说明为什么现在做、怎样算做完。技术术语或缩写首次出现时，当场用白话解释它是什么、与当前步骤有什么关系。有项目文件时，换聊天后从项目目录和其中的 `AGENTS.md`、`handoff.md` 续接。
 
 ## 工程测试模板
 
