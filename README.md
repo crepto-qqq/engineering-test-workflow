@@ -1,6 +1,6 @@
-# 工程测试交付 Skill
+# 陌生任务与领域上手 Skill
 
-接到陌生任务后，先判断它属于哪一类，再给出判断依据。用户可以指定类别。工程测试与验证有完整流程，可从澄清交付物、准备条件、记录测试，一直走到报告和交接。
+第一次接手任务或学习陌生领域时，用这个 Skill 判断任务类型、理解判断依据、梳理目标和第一步。你可以指定类别。工程测试与验证是首个完整工作流，覆盖交付要求、开测准备、执行留证、报告和交接。
 
 ## 在 Windows 上安装
 
@@ -11,13 +11,15 @@ $skillHome = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $env:USER
 git clone https://github.com/crepto-qqq/engineering-test-workflow.git (Join-Path $skillHome 'skills/engineering-test-workflow')
 ```
 
-在 Codex 输入 `$engineering-test-workflow`，并附上任务原文和可用资料。例如：
+在 Codex 输入 `$engineering-test-workflow`，并附上任务原文、学习目标或手头资料。
+
+> $engineering-test-workflow 我想从零了解图像传感器。帮我明确入门目标，告诉我第一步学什么。
 
 > $engineering-test-workflow 我第一次接手风扇转速验证。这是任务说明和测试记录，请帮我确认交付要求，边带边做。
 
-Agent 会询问「边带边做」或「以整理为主」。两种方式使用同一套项目文件，可随时切换。换聊天后，从项目目录和其中的 `AGENTS.md`、`handoff.md` 续接。
+Agent 会询问「边带边做」或「以整理为主」，可随时切换。有项目文件时，换聊天后从项目目录和其中的 `AGENTS.md`、`handoff.md` 续接。
 
-## 模板
+## 工程测试模板
 
 | 文件 | 用途 |
 | --- | --- |
@@ -31,7 +33,7 @@ Agent 会询问「边带边做」或「以整理为主」。两种方式使用�
 
 空白模板在 [assets/templates](assets/templates)。Agent 会为工程测试项目生成整套模板，已有文件可以接着使用。真实项目请放在单独的工作目录。
 
-## 从示例开始
+## 工程测试示例
 
 虚构风扇案例提供[原始输入](examples/fictional-fan/project/evidence/input.md)和[填好的项目](examples/fictional-fan/project)。输入含任务说明、验收条件和现场记录，项目展示无效轮次、复测、有效但超限的结果以及交接。
 
