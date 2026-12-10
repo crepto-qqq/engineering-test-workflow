@@ -17,13 +17,14 @@ git clone https://github.com/crepto-qqq/engineering-test-workflow.git (Join-Path
 
 > $engineering-test-workflow 我第一次接手风扇转速验证。这是任务说明和测试记录，请帮我确认交付要求，边带边做。
 
-Agent 会询问「边带边做」或「以整理为主」，可随时切换。边带边做时，每步说明为什么现在做、怎样算做完。技术术语或缩写首次出现时，当场用白话解释它是什么、与当前步骤有什么关系。有项目文件时，换聊天后从项目目录和其中的 `AGENTS.md`、`handoff.md` 续接。
+Agent 会询问「边带边做」或「以整理为主」，可随时切换。边带边做时，每步说明为什么现在做、怎样算做完。技术术语或缩写首次出现时，当场用白话解释它是什么、与当前步骤有什么关系。有项目文件时，换聊天后从项目目录和其中的 `AGENTS.md`、`handoff.md` 续接。看整个项目做到哪里时，打开 `roadmap.md`。
 
 ## 工程测试模板
 
 | 文件 | 用途 |
 | --- | --- |
 | `AGENTS.md` | 项目入口和文档索引 |
+| `roadmap.md` | 从接手到交付的步骤、理由、依赖、完成标志和进度 |
 | `requirements.md` | 对象、交付物、要求、验收和出处 |
 | `test-plan.md` | 测试方法、条件、样品配置和开测清单 |
 | `test-log.md` | 执行记录、异常、复测和证据位置 |
@@ -35,6 +36,6 @@ Agent 会询问「边带边做」或「以整理为主」，可随时切换。�
 
 ## 工程测试示例
 
-虚构风扇案例提供[原始输入](examples/fictional-fan/project/evidence/input.md)和[填好的项目](examples/fictional-fan/project)。输入含任务说明、验收条件和现场记录，项目展示无效轮次、复测、有效但超限的结果以及交接。
+虚构风扇案例提供[原始输入](examples/fictional-fan/project/evidence/input.md)和[填好的项目](examples/fictional-fan/project)。输入含任务说明、验收条件和现场记录，项目展示无效轮次、复测、有效但超限的结果以及交接。 [示例路线图](examples/fictional-fan/project/roadmap.md)
 
 文档分工和跨聊天交接方式参考了 [skJack/research-workflow](https://github.com/skJack/research-workflow)。本项目的工作流、脚本和模板为原创。
