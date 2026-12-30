@@ -1,0 +1,7 @@
+id,run,condition,value,unit,source
+REQ-01-F-01,R02@30s,R02 上电后 30/40/50 s,1980,rpm,input.md S4 L36 转速读数[1]
+REQ-01-F-01,R02@40s,R02 上电后 30/40/50 s,2000,rpm,input.md S4 L36 转速读数[2]
+REQ-01-F-01,R02@50s,R02 上电后 30/40/50 s,1990,rpm,input.md S4 L36 转速读数[3]
+REQ-01-F-02,R03@30s,R03 上电后 30/40/50 s,1800,rpm,input.md S4 L37 转速读数[1]
+REQ-01-F-02,R03@40s,R03 上电后 30/40/50 s,1820,rpm,input.md S4 L37 转速读数[2]
+REQ-01-F-02,R03@50s,R03 上电后 30/40/50 s,1810,rpm,input.md S4 L37 转速读数[3]
